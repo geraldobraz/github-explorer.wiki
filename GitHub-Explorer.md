@@ -1,5 +1,3 @@
-# GitHub Explorer
-
 GitHub Explorer is a ReactJS application that helps people find GitHub repositories using the GitHub API. For each repository the user can easily visualize all the opened issues for that repository.
 
 ## Application
